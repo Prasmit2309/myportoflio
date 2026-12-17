@@ -1,0 +1,45 @@
+html {
+	scroll-behavior: smooth;
+}
+
+body {
+	background:
+		linear-gradient(
+			#050816 0%,
+			#101b35 50%,
+			#193b5a 100%
+		);
+	color : #e8dfcf;
+}
+
+header {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+
+	padding: 10px ;
+	border-bottom: 1px solid #101b35;
+}
+
+header h2 {
+	font-size: 25px;
+	font-weight: lighter;
+	letter-spacing: 1px;
+}
+nav a{
+	font-size: 15px;
+	color:#ffffff;
+	text-decoration: none;
+	margin-right: 15px;
+	transition: color 0.3s;
+}
+nav a:hover {
+	color:#d0603a;
+}
+
+.info {
+	height: calc(100vh - 20px);
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
